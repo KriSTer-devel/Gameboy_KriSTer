@@ -1,0 +1,23 @@
+{
+  "core_id": "gameboy",
+  "krister_repo": "https://github.com/KriSTer-devel/Gameboy_KriSTer",
+  "name": "Game Boy / Game Boy Color",
+  "category": "Console",
+  "upstream_repo": "https://github.com/MiSTer-devel/Gameboy_MiSTer.git",
+  "upstream_commit": "f6796f3a021db61f804c3151678941ce4d74a3b9",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_gameboy_kv260.tcl",
+  "rtl_file_count": 20,
+  "pll": {
+    "vco_mhz": 1577.083,
+    "err_pct": 0.0032,
+    "mult_f": 94.625,
+    "divclk_divide": 3,
+    "clk0_divide_f": 23.5,
+    "clk1_divide": 47,
+    "clk2_divide": 24
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "160x144 @ 59.73 Hz, AXI_ERR=0"
+}
